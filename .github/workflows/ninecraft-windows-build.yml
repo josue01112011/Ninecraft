@@ -48,4 +48,3 @@ jobs:
         path: |
           build/ninecraft/${{env.BUILD_TYPE}}/ninecraft.exe
           internal_overrides
-
